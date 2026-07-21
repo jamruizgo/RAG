@@ -1,0 +1,6 @@
+langchain>=0.2.0
+langchain-openai
+langchain-postgres
+langgraph
+psycopg[binary]
+python-dotenv
